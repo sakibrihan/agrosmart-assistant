@@ -1,0 +1,5 @@
+{
+  "name": "AgroSmart Assistant",
+  "description": "A farmer-friendly digital assistant for crop planning, weather advisories, and farm management.",
+  "requestFramePermissions": ["camera"]
+}
